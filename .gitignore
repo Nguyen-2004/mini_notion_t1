@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Env files
+*.env
+
+# Logs
+*.log
+
+# Build
+client/build/
+server/dist/
